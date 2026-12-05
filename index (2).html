@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>নূরুল ইলম — পূর্ণাঙ্গ ইসলামিক অ্যাপ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>নূরুল ইলম</h1>
+    <p>ইসলামিক আলোচনা, নামাজ, সূরা, দোয়া ও কুইজ</p>
+  </header>
+
+  <main class="container">
+    <input
+      type="text"
+      id="searchBox"
+      class="search-input"
+      placeholder="যেকোনো বিষয়, নামাজ, সূরা বা দোয়া খুঁজুন..."
+    />
+
+    <nav id="categoryTabs" class="tabs-bar"></nav>
+    <section id="appContent" class="content-area"></section>
+  </main>
+
+  <!-- আলাদা ডেটা ফাইলসমূহ -->
+  <script src="data/asma-ul-husna.js"></script>
+  <script src="data/salat-guide.js"></script>
+  <script src="data/surahs.js"></script>
+  <script src="data/duas.js"></script>
+  <script src="data/wudu-ghusl.js"></script>
+  <script src="data/ramadan-eid.js"></script>
+  <script src="data/sahaba-stories.js"></script>
+  <script src="data/islamic-quiz.js"></script>
+
+  <!-- মূল অ্যাপ লজিক -->
+  <script src="app.js"></script>
+</body>
+</html>
